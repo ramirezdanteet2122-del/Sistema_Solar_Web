@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@400;700&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Exo 2', sans-serif;
+  background-color: #0b0c1e;
+  color: #c8d6e0;
+}
+
+
+header {
+  position: sticky;
+  top: 0;
+}
+
+h1, h2 {
+  font-family: 'Exo 2', sans-serif;
+  color: #e2b96f;
+  text-align: center;
+}
+
+p {
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+strong { 
+  color: #e2b96f; 
+  }
+
+em { 
+  color: #5da8d6; 
+  }
+
+.encabezado {
+  background-color: #1a1f3a;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 2px solid #e2b96f;
+}
+
+.titulo-principal {
+  font-size: 2rem;
+  color: #e2b96f;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.subtitulo-header {
+  font-size: 1rem;
+  color: #5da8d6;
+  margin: 0;
+  font-style: italic;
+  } 
+
+.navegacion {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+  margin: 10px 0;
+}
+
+.lista-nav {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.enlace-nav {
+  color: #c8d6e0;
+  text-decoration: none;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.contenido-principal {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.seccion {
+  margin-bottom: 30px;
+}
+
+.titulo-seccion {
+  font-size: 1.4rem;
+  color: #5da8d6;
+  margin-bottom: 10px;
+}
+
+/* ---- Pie de página ---- */
+.pie-pagina {
+  background-color: #1a1f3a;
+  text-align: center;
+  padding: 10px;
+  border-top: 2px solid #e2b96f;
+ }
+
+.texto-footer {
+  color: #5da8d6;
+  font-size: 0.8rem;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.imagen-observatorio {
+  width: 100%;
+  max-width: 600px;
+}
+
+.cards-contenedor {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 280px;
+  border: 2px solid #5da8d6;
+  border-radius: 10px;
+  margin: 0;
+  padding: 20px;
+  background-color: #1a1f3a;
+}
+
+.card-foto {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 16px auto;
+  border: 3px solid #e2b96f;
+  }
+
+.card-nombre {
+  font-size: 1.2rem;
+  color: #e2b96f;
+  text-align: center;
+  margin: 0 0 4px 0;
+}
+
+.card-cargo {
+  font-size: 0.85rem;
+  color: #5da8d6;
+  text-align: center;
+  margin: 0 0 12px 0;
+  text-transform: uppercase;
+}
+
+.card-dato {
+  font-size: 0.9rem;
+  color: #c8d6e0;
+  margin: 6px 0;
+  padding: 6px 10px;
+  background-color: #0b0c1e;
+  border-radius: 4px;
+}
